@@ -1,0 +1,4 @@
+fastparquet
+pandas
+openpyxl
+numpy
